@@ -21,7 +21,7 @@ The postings per role chart is led by Data Engineer (129 thousand), Data Analyst
 
 The LinkedIn figure matches the sum of the labels `via LinkedIn` and `LinkedIn` from the Python results (149 955 + 22 340). The dashboard therefore merges source labels, which is a cleaning step that the raw data does not have.
 
-The monthly chart is titled "Work-from-Home Flag", but its values add up to exactly 478 895. It therefore shows all postings per month and not only remote ones. The title should be changed. The series peaks in February (55 336), falls from September and reaches its lowest point in November (13 719). This drop may reflect how the data was collected and not a real change in hiring, so it should not be presented as a market trend without further checks.
+The chart "Job Postings by Month" shows all postings per month, and its values add up to exactly 478 895. The series peaks in February (55 336), falls from September and reaches its lowest point in November (13 719). This drop may reflect how the data was collected and not a real change in hiring, so it should not be presented as a market trend without further checks.
 
 ## Page 2: Skills and Compensation
 
@@ -52,7 +52,7 @@ Filters: job source and month.
 | Unique countries | 160 |
 | Health insurance mention | 12.84 % |
 
-The United States dominates the country ranking with 140 thousand postings, followed by India (39 thousand), the United Kingdom (36 thousand), France (23 thousand) and Germany (19 thousand). Sudan appears in the top 10 with 11 thousand postings, which is unexpected for a data job market and should be verified in the source data before it is reported as a finding.
+The United States dominates the country ranking with 140 thousand postings, followed by India (39 thousand), the United Kingdom (36 thousand), France (23 thousand) and Germany (19 thousand). Sudan appears in the top 10 with 11 thousand postings. A direct query in PostgreSQL confirms this value: `Sudan` has 10 688 postings (about 2.23 % of the dataset) and there is no separate row for South Sudan. The figure is therefore correct, but it most likely reflects how the source data was collected and not demand for data roles in Sudan. This interpretation has not been verified.
 
 The ranking of countries by average salary is topped by Panama (219 thousand), Northern Mariana Islands (216 thousand) and Cayman Islands (208 thousand). These countries probably have very few postings with salary, so the ranking may show small samples and not real pay levels. A minimum sample size per country, like the 100-posting threshold used in the Python stage, would fix this.
 
