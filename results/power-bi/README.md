@@ -2,7 +2,7 @@
 
 This document describes the Power BI dashboard built on top of the validated PostgreSQL database `portfolio_data_jobs`. The dashboard has three pages. Its numbers come from the same 478 895 postings as the SQL and Python stages, so they can be checked against [`results/python/README.md`](../python/README.md).
 
-The `.pbix` file is stored in the `power-bi` folder of the [project Google Drive folder](https://drive.google.com/drive/folders/1NIMxwh9M63p4NvJNOmcM3NqkFhnhacTO?usp=sharing). It is not kept in Git because of its binary format. Screenshots of each page belong in [`power-bi/screenshots/`](../../power-bi/screenshots/).
+The `.pbix` file is stored in the `power-bi` folder of the [project Google Drive folder](https://drive.google.com/drive/folders/1NIMxwh9M63p4NvJNOmcM3NqkFhnhacTO?usp=sharing). It is not kept in Git because of its binary format. Static exports of the pages are available in [`power-bi/screenshots/`](../../power-bi/screenshots/): [page 1](../../power-bi/screenshots/data-talent-market-analysis-1.pdf), [page 2](../../power-bi/screenshots/data-talent-market-analysis-2.pdf) and [page 3](../../power-bi/screenshots/data-talent-market-analysis-3.pdf).
 
 ---
 
